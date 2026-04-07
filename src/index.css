@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --color-background: #0f131c;
+  --color-surface: #0f131c;
+  --color-surface-container-lowest: #0a0e17;
+  --color-surface-container-low: #181b25;
+  --color-surface-container: #1c1f29;
+  --color-surface-container-high: #262a34;
+  --color-surface-container-highest: #31353f;
+  
+  --color-primary: #f2ca50;
+  --color-primary-container: #d4af37;
+  --color-on-primary: #3c2f00;
+  
+  --color-secondary: #66dd8b;
+  --color-error: #ffb4ab;
+  
+  --color-on-surface: #dfe2ef;
+  --color-on-surface-variant: #d0c5af;
+  --color-outline-variant: #4d4635;
+}
+
+@layer utilities {
+  .sparkline-glow {
+    filter: drop-shadow(0 0 4px rgba(102, 221, 139, 0.4));
+  }
+  .sparkline-glow-error {
+    filter: drop-shadow(0 0 4px rgba(255, 180, 171, 0.4));
+  }
+  .glass-panel {
+    background: rgba(15, 19, 28, 0.8);
+    backdrop-filter: blur(12px);
+  }
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+}

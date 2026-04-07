@@ -1,0 +1,5 @@
+{
+  "name": "Real-Time Trading Dashboard",
+  "description": "A real-time trading dashboard with live ticker prices and interactive charts.",
+  "requestFramePermissions": []
+}
